@@ -13,6 +13,7 @@
 # 👨‍💻 About Me
 
 ```yaml
+- 🎓 Student of Systems Analysis and Development
 - 🎓 Bachelor of Law | Lawyer.
 - 💻 Passionate about technology and programming.
 - 🌱 Currently studying Information Technology.
